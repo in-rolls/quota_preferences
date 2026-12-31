@@ -6,6 +6,17 @@
 
 **Coverage.** 16 numbered exhibits mapped. Of 72 selected estimate, standard error and sample comparisons, 70 match all three and 2 differ on at least one. The release directs users to set the path in 0_0_reserv_master.do. No Stata executable on PATH. Original REDS and NES interviews unavailable. This is a local assessment of the available materials. No native run is certified.
 
+## Findings
+
+[PR 1](https://github.com/in-rolls/quota_preferences/pull/1) records the baseline. Each check starts from that comparison. The ranking prioritizes consequences for the main claim, then secondary outcomes and reporting details. Unresolved explanations are listed separately.
+
+| Rank | Finding and evidence | Implication |
+|---|---|---|
+| 1 | [Retrospective preferences](https://github.com/in-rolls/quota_preferences/issues/2) · [PR 3](https://github.com/in-rolls/quota_preferences/pull/3) · [Files](https://github.com/in-rolls/quota_preferences/tree/f001_preferences/findings/f001_preferences) | With the same 231 village terms, using other villages’ preferences moves the construction contrast from −5.62 to −2.71 points. Maintenance moves little. |
+| 2 | [Direction of construction changes](https://github.com/in-rolls/quota_preferences/issues/4) · [PR 5](https://github.com/in-rolls/quota_preferences/pull/5) · [Files](https://github.com/in-rolls/quota_preferences/tree/f002_direction/findings/f002_direction) | The +2.44-point slope under reservation differs from the reservation contrast. The latter is +0.03 points at the average gap. |
+| 3 | [Direct changes in reservation](https://github.com/in-rolls/quota_preferences/issues/6) · [PR 7](https://github.com/in-rolls/quota_preferences/pull/7) · [Files](https://github.com/in-rolls/quota_preferences/tree/f003_switches/findings/f003_switches) | Only 28 villages switch directly between open and women-reserved terms. The within-good result there is imprecise. |
+| 4 | [Attitude survey sample](https://github.com/in-rolls/quota_preferences/issues/8) · [PR 9](https://github.com/in-rolls/quota_preferences/pull/9) · [Files](https://github.com/in-rolls/quota_preferences/tree/f004_sample/findings/f004_sample) | Table 11 lists 20,332 observations. The archive has 20,325 and both models use 20,322. Rounded coefficients are unchanged. |
+
 ## Reproduce
 
 Obtain [ICPSR 130324 V1.1](https://doi.org/10.3886/E130324) under its access conditions. Run `./reproduction/run.sh /path/to/ICPSR_130324-V1.1.zip` or place the original ZIP under `data/external/` and run `./reproduction/run.sh`. The script verifies the nested deposit and four constructed files. The [manifest](upstream/icpsr_130324_v1_1/manifest.csv) identifies the ZIP and its extracted contents.
