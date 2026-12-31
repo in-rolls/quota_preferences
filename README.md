@@ -37,3 +37,7 @@ for script in findings/*/check.R; do
   Rscript --vanilla "$script" || exit 1
 done
 ```
+
+### Refit both preference measures after each village deletion
+
+[The two construction estimates stay apart through all 141 village deletions.](findings/f005_influence/README.md) · [Issue 11](https://github.com/in-rolls/quota_preferences/issues/11)
